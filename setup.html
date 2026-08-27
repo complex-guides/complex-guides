@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Setup — Complex Guides</title>
+
+  <link rel="icon" href="https://media.discordapp.net/attachments/1533694755915956365/1534485960538984458/content.png?format=webp&quality=lossless&width=320&height=320">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true">
+    <span class="orb-1"></span>
+    <span class="orb-2"></span>
+    <span class="orb-3"></span>
+  </div>
+  <button class="menu-toggle" aria-label="Menu">☰</button>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo-wrap"><img src="https://media.discordapp.net/attachments/1533694755915956365/1534485960538984458/content.png?format=webp&quality=lossless&width=320&height=320" alt="Complex"></div>
+        <div>
+          <div class="brand-text">COMPLEX</div>
+          <div class="brand-sub">Customer Guides</div>
+        </div>
+      </div>
+      <nav>
+        <div class="nav-group">
+          <div class="nav-label">Start</div>
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link active" href="setup.html">Setup</a>
+          <a class="nav-link" href="redeem.html">Redeem Key</a>
+          <a class="nav-link" href="download.html">Download</a>
+        </div>
+        <div class="nav-group">
+          <div class="nav-label">Products</div>
+          <a class="nav-link" href="perm-unban.html">Perm Unban</a>
+          <a class="nav-link" href="temp-unban.html">Temp Unban</a>
+        </div>
+        <div class="nav-group">
+          <div class="nav-label">Help</div>
+          <a class="nav-link" href="troubleshooting.html">Troubleshooting</a>
+          <a class="nav-link" href="support.html">Support</a>
+        </div>
+      </nav>
+      <a class="store-btn" href="https://complex.mykomerza.com/" target="_blank" rel="noopener">Visit Store</a>
+    </aside>
+    <main class="main">
+      <article class="content">
+        <h1>Setup</h1>
+        <p>One-time PC prep before you touch the loader.</p>
+        <h2>Disable Windows Defender</h2>
+        <ol>
+          <li>Windows Security → Virus & threat protection → Manage settings</li>
+          <li>Real-time protection → <strong>Off</strong></li>
+          <li>Tamper protection → <strong>Off</strong></li>
+          <li>Exclusions → add your loader folder</li>
+        </ol>
+        <div class="notice">Skip this and Windows deletes the loader instantly.</div>
+        <h2>Install Visual C++</h2>
+        <ul>
+          <li><a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" target="_blank" rel="noopener">VC++ x64</a></li>
+          <li><a href="https://aka.ms/vs/17/release/vc_redist.x86.exe" target="_blank" rel="noopener">VC++ x86</a></li>
+        </ul>
+        <h2>Other antivirus</h2>
+        <p>Disable or uninstall Avast, Norton, McAfee, etc.</p>
+        <h2>Loader folder</h2>
+        <p>Create <code>C:\downloads</code> — not your browser Downloads folder.</p>
+        <div class="folder-hint"><img src="img/downloads-folder.png" alt="C:\downloads"></div>
+        <ol>
+          <li>File Explorer → Local Disk (C:)</li>
+          <li>New Folder → name it <code>downloads</code></li>
+          <li>Add <code>C:\downloads</code> to Defender exclusions</li>
+        </ol>
+        <p><strong>Next:</strong> <a href="redeem.html">Redeem</a> → <a href="download.html">Download</a></p>
+      </article>
+      <footer class="footer">Copyright 2026 © Complex</footer>
+    </main>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
